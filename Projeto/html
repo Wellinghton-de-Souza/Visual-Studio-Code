@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Página de Portifólio</title>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1>Portfólio - Wellinghton</h1>
+      <p class="funcao">Desenvolvedor WEB Full Stack</p>
+    </header>
+
+    <section>
+      <h2>Sobre mim</h2>
+      <p>Apenas uma pessoa curiosa que tenta aprender o que gosta.</p>
+    </section>
+
+    <section>
+      <h2>Habilidades</h2>
+
+      <div class="Habilidade">
+        <div class="habilidades">
+          <h3>Linguagens</h3>
+          <ul>
+            <li>C</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+
+        <div class="habilidades">
+          <h3>Tecnologias</h3>
+          <ol>
+            <li>React</li>
+            <li>Node</li>
+            <li>Express JS</li>
+            <li>Viter</li>
+            <li>SASS</li>
+            <li>Tailwind</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projetos</h2>
+      <div class="Projetos">
+        <div class="Projeto">
+          <h3>Five Nights at freddy's</h3>
+          <img
+            width="600"
+            src="/Imagens/Michael Afton - Five Night At Fredy.png"
+            alt="Print do Five Night"
+          />
+          <a target="_blank" href="https://www.youtube.com/watch?v=2QZ8YNs2dw4"
+            >Clique aqui para acessar</a
+          >
+        </div>
+
+        <div class="Projeto">
+          <h3>Blue Lock</h3>
+          <img width="600" src="/Imagens/Blue Lock.jpeg" alt="Blue Lock" />
+          <a
+            target="_blank"
+            href="https://www.youtube.com/watch?v=Wzu6UxZozyk&list=RDWzu6UxZozyk&start_radio=1"
+            >Clique aqui para acessar</a
+          >
+        </div>
+
+        <div class="Projeto">
+          <h3>Super Mario World</h3>
+          <img
+            width="600"
+            src="/Imagens/WhatsApp Image 2026-12-08 at 22.32.37.jpeg"
+            alt="Vice Versa Manor"
+          />
+          <a target="_blank" href="https://www.youtube.com/watch?v=F9NMrPrerC0"
+            >Clique aqui para acessar</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <h2>Informações de contato</h2>
+        <p>Email:xxx@yyy.com</p>
+        <p>Telefone: xx xxxxx-xxxx</p>
+        <p>
+          Site:
+          <a target="_blank" href="https://www.smwcentral.net/?p=main"
+            >Hacks de Mario</a
+          >
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
