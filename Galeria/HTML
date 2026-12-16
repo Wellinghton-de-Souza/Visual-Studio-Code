@@ -13,14 +13,19 @@
     <link rel="stylesheet" href="style.css" />
   </head>
 
-  <body>
+  <body class="">
     <header>
       <h1>Portfólio - Wellinghton</h1>
+
+      <div>
+        <button class="b-light">Light</button>
+        <button class="b-dark">Dark</button>
+      </div>
       <p class="funcao">Desenvolvedor WEB Full Stack</p>
     </header>
 
     <section>
-      <h2>Sobre mim</h2>
+      <h2 class="Sobre">Sobre mim</h2>
       <p>Apenas uma pessoa curiosa que tenta aprender o que gosta.</p>
     </section>
 
@@ -92,8 +97,11 @@
     </section>
 
     <footer>
-      <div>
-        <h2>Informações de contato</h2>
+      <h2>Informações de contato</h2>
+
+      <button class="informações">Exibir Informações</button>
+
+      <div class="ocultar">
         <p>Email:xxx@yyy.com</p>
         <p>Telefone: xx xxxxx-xxxx</p>
         <p>
@@ -104,5 +112,7 @@
         </p>
       </div>
     </footer>
+
+    <script src="script.js"></script>
   </body>
 </html>
