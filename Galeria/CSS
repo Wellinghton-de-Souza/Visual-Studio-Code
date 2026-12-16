@@ -10,12 +10,21 @@ body {
   font-family: "Montserrat";
 }
 
+.light {
+  background-color: #eee;
+  color: #222;
+}
+
 header {
   background-color: #111;
   padding: 30px 40px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+.light header {
+  background-color: #ddd;
 }
 
 .funcao {
@@ -68,14 +77,57 @@ img {
 }
 
 a {
-  color: white;
+  color: inherit;
+  transition: color 0.2s linear;
 }
 
 a:hover {
   color: lightblue;
 }
 
+.light a:hover {
+  color: #555;
+}
+
 footer {
- align-items: center;
- text-align: center;
+  align-items: center;
+  text-align: center;
+}
+
+.amarelo {
+  color: yellow;
+}
+
+.vermelho {
+  color: red;
+}
+
+button {
+  padding: 5px 15px;
+  border-radius: 1000px;
+  border: none;
+  background-color: #eee;
+  transition: background-color 0.2s linear;
+  cursor: pointer;
+}
+
+.light button {
+  background-color: #aaa;
+  color: white;
+}
+
+button:hover {
+  background-color: #bbb;
+}
+
+.light button:hover {
+  background-color: #777;
+}
+
+.ocultar {
+  display: none;
+}
+
+.ocultar.visivel {
+  display: block;
 }
